@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+pydantic-settings
+google-genai
+langgraph
+langchain
+langchain-google-genai
+sqlalchemy
+pandas
+chromadb
+pytest
+httpx
